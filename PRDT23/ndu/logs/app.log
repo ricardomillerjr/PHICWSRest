@@ -1,0 +1,30 @@
+2026-03-26 01:34:58.194  INFO 54935 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Starting NduApplicationTests using Java 1.8.0_461 on pop-os with PID 54935 (started by millerr in /home/millerr/BackUP/millerr/Projects/Projects/PRDT23/ndu)
+2026-03-26 01:34:58.199  INFO 54935 --- [main] phic.gov.ph.ndu.NduApplicationTests      : The following 1 profile is active: "local"
+2026-03-26 01:34:58.234 DEBUG 54935 --- [main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@62f87c44
+2026-03-26 01:34:58.687 DEBUG 54935 --- [main] o.s.j.d.DriverManagerDataSource          : Loaded JDBC driver: oracle.jdbc.OracleDriver
+2026-03-26 01:34:58.770 DEBUG 54935 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-03-26 01:34:58.810 DEBUG 54935 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 13 mappings in 'requestMappingHandlerMapping'
+2026-03-26 01:34:58.823 DEBUG 54935 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-03-26 01:34:58.827 DEBUG 54935 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-03-26 01:34:58.894  INFO 54935 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Started NduApplicationTests in 0.943 seconds (JVM running for 1.233)
+2026-03-26 01:34:58.975 DEBUG 54935 --- [SpringApplicationShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@62f87c44, started on Thu Mar 26 01:34:58 UTC 2026
+2026-03-26 01:40:36.270  INFO 57015 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Starting NduApplicationTests using Java 1.8.0_461 on pop-os with PID 57015 (started by millerr in /home/millerr/BackUP/millerr/Projects/Projects/PRDT23/ndu)
+2026-03-26 01:40:36.271  INFO 57015 --- [main] phic.gov.ph.ndu.NduApplicationTests      : The following 1 profile is active: "local"
+2026-03-26 01:40:36.321 DEBUG 57015 --- [main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@67af833b
+2026-03-26 01:40:36.751 DEBUG 57015 --- [main] o.s.j.d.DriverManagerDataSource          : Loaded JDBC driver: oracle.jdbc.OracleDriver
+2026-03-26 01:40:36.833 DEBUG 57015 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-03-26 01:40:36.875 DEBUG 57015 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 13 mappings in 'requestMappingHandlerMapping'
+2026-03-26 01:40:36.888 DEBUG 57015 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-03-26 01:40:36.893 DEBUG 57015 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-03-26 01:40:36.959  INFO 57015 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Started NduApplicationTests in 0.963 seconds (JVM running for 1.263)
+2026-03-26 01:40:37.038 DEBUG 57015 --- [SpringApplicationShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@67af833b, started on Thu Mar 26 01:40:36 UTC 2026
+2026-03-26 01:53:09.602  INFO 59296 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Starting NduApplicationTests using Java 1.8.0_461 on pop-os with PID 59296 (started by millerr in /home/millerr/BackUP/millerr/Projects/Projects/PRDT23/ndu)
+2026-03-26 01:53:09.603  INFO 59296 --- [main] phic.gov.ph.ndu.NduApplicationTests      : The following 1 profile is active: "local"
+2026-03-26 01:53:09.639 DEBUG 59296 --- [main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@2b5cb9b2
+2026-03-26 01:53:10.080 DEBUG 59296 --- [main] o.s.j.d.DriverManagerDataSource          : Loaded JDBC driver: oracle.jdbc.OracleDriver
+2026-03-26 01:53:10.165 DEBUG 59296 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-03-26 01:53:10.211 DEBUG 59296 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 13 mappings in 'requestMappingHandlerMapping'
+2026-03-26 01:53:10.223 DEBUG 59296 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-03-26 01:53:10.227 DEBUG 59296 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-03-26 01:53:10.294  INFO 59296 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Started NduApplicationTests in 0.973 seconds (JVM running for 1.265)
+2026-03-26 01:53:10.373 DEBUG 59296 --- [SpringApplicationShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@2b5cb9b2, started on Thu Mar 26 01:53:09 UTC 2026
