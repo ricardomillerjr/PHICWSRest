@@ -82,22 +82,10 @@ public class ClaimsRepositoryImpl implements ClaimsRepository {
 
             stmt.setString(1, parSeries);
             stmt.setString(2, parLhio);
-            stmt.registerOutParameter(3, java.sql.Types.CLOB);
+            stmt.registerOutParameter(3, java.sql.Types.VARCHAR);
 
             stmt.execute();
-            Object result = stmt.getObject(3);
-            if (result != null) {
-                if (result instanceof java.sql.Clob) {
-                    java.sql.Clob clob = (java.sql.Clob) result;
-                    long clobLength = clob.length();
-                    if (clobLength > 0) {
-                        return clob.getSubString(1, (int) clobLength);
-                    }
-                    return null;
-                }
-                return result.toString();
-            }
-            return null;
+            return stmt.getString(3);
 
         } catch (SQLException ex) {
             Logger.getLogger(ClaimsRepositoryImpl.class.getName()).log(Level.SEVERE, null, ex);

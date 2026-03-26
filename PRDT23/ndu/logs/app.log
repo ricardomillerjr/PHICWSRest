@@ -28,3 +28,13 @@
 2026-03-26 01:53:10.227 DEBUG 59296 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
 2026-03-26 01:53:10.294  INFO 59296 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Started NduApplicationTests in 0.973 seconds (JVM running for 1.265)
 2026-03-26 01:53:10.373 DEBUG 59296 --- [SpringApplicationShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@2b5cb9b2, started on Thu Mar 26 01:53:09 UTC 2026
+2026-03-26 03:27:24.694  INFO 67408 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Starting NduApplicationTests using Java 1.8.0_461 on pop-os with PID 67408 (started by millerr in /home/millerr/BackUP/millerr/Projects/Projects/PRDT23/ndu)
+2026-03-26 03:27:24.694  INFO 67408 --- [main] phic.gov.ph.ndu.NduApplicationTests      : The following 1 profile is active: "local"
+2026-03-26 03:27:24.731 DEBUG 67408 --- [main] o.s.w.c.s.GenericWebApplicationContext   : Refreshing org.springframework.web.context.support.GenericWebApplicationContext@48f5bde6
+2026-03-26 03:27:25.049 DEBUG 67408 --- [main] o.s.j.d.DriverManagerDataSource          : Loaded JDBC driver: oracle.jdbc.OracleDriver
+2026-03-26 03:27:25.277 DEBUG 67408 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-03-26 03:27:25.323 DEBUG 67408 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 13 mappings in 'requestMappingHandlerMapping'
+2026-03-26 03:27:25.334 DEBUG 67408 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-03-26 03:27:25.338 DEBUG 67408 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-03-26 03:27:25.406  INFO 67408 --- [main] phic.gov.ph.ndu.NduApplicationTests      : Started NduApplicationTests in 0.968 seconds (JVM running for 1.251)
+2026-03-26 03:27:25.486 DEBUG 67408 --- [SpringApplicationShutdownHook] o.s.w.c.s.GenericWebApplicationContext   : Closing org.springframework.web.context.support.GenericWebApplicationContext@48f5bde6, started on Thu Mar 26 03:27:24 UTC 2026
